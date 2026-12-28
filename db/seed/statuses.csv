@@ -1,0 +1,5 @@
+id,name,sort_order,description
+active-automated,Active Automated,1,"Operational aid to navigation maintained remotely by national maritime authorities using solar, grid, or battery-backed modern optics and automated monitoring."
+active-heritage,Active Heritage,2,"Working navigational beacon that preserves historic Fresnel glass, traditional masonry architecture, or ceremonial heritage lighting alongside active maritime duty."
+decommissioned-museum,Decommissioned / Museum,3,"Extinguished or superseded tower preserved as a public maritime museum, historic monument, coastal daymark, or relocated architectural landmark."
+ruined-destroyed,Ruined / Destroyed,4,"Lost or collapsed historic beacon retained in the global atlas for its foundational engineering and navigational influence, led by the ancient Lighthouse of Alexandria."

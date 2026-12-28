@@ -1,0 +1,8 @@
+id,name,sort_order,description
+hyperradiant-fresnel,Hyperradiant Fresnel,1,"The largest Fresnel catadioptric optics ever constructed (1,330 mm focal length), standing over 3.7 m tall and capable of casting megacandela beams across more than 30 nautical miles."
+first-order-fresnel,First Order Fresnel,2,"Flagship 920 mm focal-length coastal landfall lenses standing roughly 2.6 m tall, historically rotating in mercury baths to sweep high-intensity beams from major capes and sea rocks."
+second-order-fresnel,Second Order Fresnel,3,"Versatile 700 mm focal-length island and offshore-reef optics balancing formidable luminous range against the tighter lantern diameters of wave-swept rock towers."
+third-order-fresnel,Third Order Fresnel,4,"Compact 500 mm focal-length harbor, headland, and Great Lakes lenses delivering sharp regional landfall signatures across 15 to 24 nautical miles."
+fourth-order-fresnel,Fourth Order Fresnel,5,"Workhorse 250 mm focal-length channel, inlet, and strait optics engineered for secondary coastal lights, shoal markers, and historic island stations."
+led-modern,LED / Modern Optic,6,"Low-maintenance rotating or stationary LED beacons, VRB-25 aerobeacons, and sealed-beam optics powering contemporary automated coastal navigation networks."
+historic-oil-fire,Historic Oil / Fire,7,"Pre-Fresnel wood fires, coal braziers, parabolic reflectors, and multi-wick Argand oil lamps that guided mariners from antiquity through the early nineteenth century."
