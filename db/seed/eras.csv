@@ -1,0 +1,6 @@
+id,name,sort_order,description
+ancient-medieval,Ancient / Medieval,1,"Enduring beacons founded before 1500 CE—from the lost wonder of Hellenistic Alexandria and Roman Coruna to Ireland's vaulted medieval promontory tower."
+pre-1800,Pre-1800,2,"Early-modern royal, colonial, and Baltic seamarks built between 1500 and 1799, pioneering early masonry engineering, stone vaulting, and organized national coastal lighting."
+19th-century,19th-Century,3,"The golden age of lighthouse engineering (1800–1899), defined by Augustin-Jean Fresnel's dioptric lenses, dovetailed granite rock towers, and global maritime trade expansion."
+early-20th-century,Early 20th-Century,4,"Reinforced-concrete, mercury-float, and electrified beacons erected between 1900 and 1945 as steel steamships pushed coastal navigation into harsher fog belts and offshore shoals."
+modern-post-1945,Modern Post-1945,5,"Contemporary post-war concrete spires, automated port towers, and replacement beacons shaped by radar, electric LED optics, and full remote telemetry."

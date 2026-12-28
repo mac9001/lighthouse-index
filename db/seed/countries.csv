@@ -1,0 +1,34 @@
+id,name,iso2,region_id
+gb,United Kingdom,GB,north-atlantic-europe
+ie,Ireland,IE,north-atlantic-europe
+fr,France,FR,north-atlantic-europe
+de,Germany,DE,north-atlantic-europe
+dk,Denmark,DK,north-atlantic-europe
+no,Norway,NO,north-atlantic-europe
+se,Sweden,SE,north-atlantic-europe
+fi,Finland,FI,north-atlantic-europe
+ee,Estonia,EE,north-atlantic-europe
+pt,Portugal,PT,north-atlantic-europe
+es,Spain,ES,north-atlantic-europe
+eg,Egypt,EG,mediterranean-black-sea
+it,Italy,IT,mediterranean-black-sea
+tr,Turkey,TR,mediterranean-black-sea
+gr,Greece,GR,mediterranean-black-sea
+ma,Morocco,MA,mediterranean-black-sea
+us,United States,US,us-east-gulf
+pr,Puerto Rico,PR,canada-latin-america
+ca,Canada,CA,canada-latin-america
+uy,Uruguay,UY,canada-latin-america
+ar,Argentina,AR,canada-latin-america
+cl,Chile,CL,canada-latin-america
+sa,Saudi Arabia,SA,asia-indian-ocean
+lk,Sri Lanka,LK,asia-indian-ocean
+in,India,IN,asia-indian-ocean
+jp,Japan,JP,asia-indian-ocean
+hk,Hong Kong,HK,asia-indian-ocean
+tw,Taiwan,TW,asia-indian-ocean
+sg,Singapore,SG,asia-indian-ocean
+ph,Philippines,PH,asia-indian-ocean
+za,South Africa,ZA,africa-oceania
+au,Australia,AU,africa-oceania
+nz,New Zealand,NZ,africa-oceania
